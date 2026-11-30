@@ -173,7 +173,8 @@
     "claude-vm@thevoskamps": true,
     "github-claude-identity@thevoskamps": true,
     "writing-tools@thevoskamps": true,
-    "auto-mode-tools@thevoskamps": true
+    "auto-mode-tools@thevoskamps": true,
+    "github-tools@thevoskamps": true
   },
   "extraKnownMarketplaces": {
     "thevoskamps": {
