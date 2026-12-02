@@ -242,7 +242,7 @@
     "sdlc@thevoskamps": true,
     "cc-tools@thevoskamps": true,
     "claude-vm@thevoskamps": true,
-    "github-claude-identity@thevoskamps": true,
+    "gh-cc-id@thevoskamps": true,
     "writing-tools@thevoskamps": true,
     "auto-mode-tools@thevoskamps": true,
     "github-tools@thevoskamps": true
