@@ -22,8 +22,11 @@
 #                  `claude plugin marketplace list --json`
 #                  -> `claude plugin marketplace update <name>`
 #                plugin:      each `.id` from `claude plugin list --json` whose
-#                  row has `.enabled == true`, once per id (the listing has a
-#                  row per scope) -> `claude plugin update <id>`
+#                  row has `.enabled == true` and an `.installPath`, once per
+#                  id (the listing has a row per scope)
+#                  -> `claude plugin update <id>`. A plugin built into the
+#                  CLI has no `.installPath`, nothing to fetch, and is
+#                  skipped.
 #
 #   --install  Add marketplaces, then install enabled plugins, both read from
 #              two blocks of `~/.claude/settings.json`:
@@ -159,12 +162,13 @@ listed_marketplaces() {
     jq -r '.[].name' <<<"$json"
 }
 
-# Echo each plugin id `claude plugin list --json` reports as enabled, once:
-# the listing has one row per scope the plugin is installed in.
+# Echo each plugin id `claude plugin list --json` reports as enabled and
+# installed from a marketplace, once: the listing has one row per scope the
+# plugin is installed in. A built-in plugin's row has no `.installPath`.
 listed_enabled_plugins() {
     local json
     json=$(claude plugin list --json) || return 1
-    jq -r '[.[] | select(.enabled == true) | .id] | unique | .[]' <<<"$json"
+    jq -r '[.[] | select(.enabled == true and .installPath != null) | .id] | unique | .[]' <<<"$json"
 }
 
 # --install reads $SETTINGS.
