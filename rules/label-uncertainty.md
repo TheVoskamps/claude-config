@@ -19,10 +19,21 @@ once. A result with an open case is an intermediate step.
 
 ## Assert from the source
 
-Copy a definition from where it is defined, settle a claim about state
-by running the command that reports it, and re-read state another
-writer can change before asserting it. A negative claim needs the
-whole source scanned in the current turn.
+Copy a definition from where it is defined, and settle a claim about
+state by running the command that reports it. A negative claim needs
+the whole source scanned in the current turn.
+
+A claim about state another writer can change is preceded, in the same
+turn, by the command that read it. For GitHub that covers every
+statement about an issue, a pull request, a review, a check run, a
+merge state, a bot PR, or the content of a remote branch, and the read
+is `gh`, or `git fetch` followed by a read of `origin/<branch>`. A read
+of the local checkout never answers a question about the remote.
+
+A same-turn read is the only allowed form. No label, such as "stale"
+or "as of my last read", and no judgment that the claim does not
+matter stands in for it. When no read is possible, name the check and
+what stops it, as above.
 
 ## Mark hypotheses that survive
 
