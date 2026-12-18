@@ -76,11 +76,13 @@ extend to the next.
 
 ## Subagents reach these edges too
 
-A subagent takes a choice with one answer it would defend, as the main
-session does. Everywhere else it stops and reports back rather than
-deciding for itself:
+At a choice no other rule already makes its own, a subagent takes the
+one answer it would defend, as the main session does, and otherwise
+stops and reports back rather than deciding for itself:
 
 - at a choice with more than one answer it would defend, with those
   answers;
-- at a choice with none, with the problem alone;
-- at an approval point, with the exact action it would take.
+- at a choice with none, with the problem alone.
+
+At an approval point it stops and reports back with the exact action it
+would take.
