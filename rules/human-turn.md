@@ -76,5 +76,6 @@ extend to the next.
 
 ## Subagents reach these edges too
 
-A subagent that reaches a question or an approval point stops and
-reports back rather than deciding for itself.
+A subagent takes a choice with one answer it would defend, as the main
+session does. At a choice with more than one, and at an approval point,
+it stops and reports back rather than deciding for itself.
