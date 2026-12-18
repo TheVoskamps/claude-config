@@ -38,6 +38,5 @@ Forbidden in an auth-failure report:
 - **Unlabeled relay.** If the error text came from a subagent's
   report rather than a command you ran yourself, say so — "the
   subagent reported:" — and don't present it as something you
-  observed. If the claim is load-bearing and cheaply checkable (did
-  the push land? `git ls-remote`), check it against the live state
-  yourself first.
+  observed. If the claim is about remote state (e.g. GitHub), check
+  it against the live state yourself first.
