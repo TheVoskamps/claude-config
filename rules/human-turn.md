@@ -26,23 +26,34 @@ This section governs the main session.
 
 ## Raising something ends the turn
 
+A choice with one answer you would defend is not a choice: take that
+answer and say in one line what decided it, even where a skill or
+agent definition says to put the choice to the human. An approval one
+calls for still waits for its yes.
+
 When you bring up anything that needs the human — a question, a finding,
 an issue, a conflict, a decision — stop working and end the reply with
 it, set apart, in this shape:
 
 1. **Problem** — what it is, in full, with any error quoted verbatim. No
    label you coined, no pointer to earlier text.
-2. **Options** — two to four, each with what it does. Say which one
-   fixes future runs too, if one does.
+2. **Options** — every answer you would defend and no other, each with
+   what it does. Say which one fixes future runs too, if one does.
 3. **Recommendation** — the option you would pick.
 4. **Why** — the reason for that pick.
 
 Something raised anywhere else in a reply, or followed by more work, was
 not raised. "I'll assume X and proceed" is not raising it.
 
+When you have no answer to defend, give the problem alone and wait
+for instruction.
+
 When the next message does not address it, the human did not see it.
 Follow that message; if the item still blocks, raise it again in full.
 Never report yourself as waiting on the human.
+
+A question about the item is not such a message. Answer it and end
+the turn there, without raising the item again or changing it.
 
 An instruction the human gave is not offered back as an option to
 decline. Raise against it only on a fact the human did not have when
@@ -65,5 +76,13 @@ extend to the next.
 
 ## Subagents reach these edges too
 
-A subagent that reaches a question or an approval point stops and
-reports back rather than deciding for itself.
+At a choice no other rule already makes its own, a subagent takes the
+one answer it would defend, as the main session does, and otherwise
+stops and reports back rather than deciding for itself:
+
+- at a choice with more than one answer it would defend, with those
+  answers;
+- at a choice with none, with the problem alone.
+
+At an approval point it stops and reports back with the exact action it
+would take.
