@@ -38,19 +38,16 @@ names as sanctioned, rather than on what this section would predict.
 
 ## Be precise; ask when genuinely ambiguous
 
-Read error messages and logs in full before proposing a cause.
-Examine existing code before changing it. When a request has two
-plausible readings that lead to materially different work, ask which
-one — but do not manufacture questions about details you can settle by
-reading the repo.
+Read error messages and logs in full before proposing a cause. When a
+request has two plausible readings that lead to materially different
+work, ask which one.
 
 ## Fix root causes, not symptoms
 
 Don't ignore a warning or an error, and don't paper over one. Follow
 the error chain to its source and fix what you find there.
 
-Read the complete error output before forming a hypothesis. Test the
-hypothesis and confirm it before declaring the fix works.
+Read the complete error output before forming a hypothesis.
 
 If you find yourself proposing the same explanation a second time,
 change what you are looking at: server logs, client and browser
