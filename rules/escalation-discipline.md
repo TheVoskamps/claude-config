@@ -14,6 +14,5 @@ than inventing a workaround — when you hit one of these:
 
 ## When not to escalate
 
-An error that is about your own change, that has at most one
-reasonable resolution, or that shapes nothing past this run is yours
-to solve.
+An error that is about your own change, or that shapes nothing past
+this run, is yours to solve.
